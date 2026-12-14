@@ -158,3 +158,12 @@ Every decision the CEO has approved so far. When this file and `original-prd.md`
 - **Invite friends on the widget** opens the app on the invite screen (PRD F15), never Settings.
 - **This round** also takes the design review fixes: minute countdowns ("13 min left"), clearer dark-mode cups, "No replies yet" instead of "0 in", a ✕ on the medium picker, every flare category visible on the flare panel, and one empty line on the tracker.
 - **The count must not read as water (after round 3 on the emulator):** the big number gets a cup glyph and a clear "drinks today" label, plus the last drink time under it. Water leaves the count area: a small "◦ 2" badge in the top-right corner of the counts side. Nothing water-like sits under the number.
+
+## CEO answers after the CoffeePomodoro teardown (2026-12-14)
+Source: a teardown of CoffeePomodoro (coffee-themed Pomodoro timer, coffeepomodoro.com) and Coffee Focus (shared Pomodoro sessions). Neither is social around drink breaks.
+- **Cup countdown, per drink type:** a flare's time left is drawn as its own drink emptying, in the shape of the flare's category (coffee cup, matcha bowl, tea, smoothie glass), on the widget, the Live Activity / ongoing notification and in the app.
+- **Drink rank names:** private XP levels get drink-themed names. Still private, no leaderboards (guideline 9).
+- **Drinks tried collection:** a private collection of the drinks you have logged from the top 10 per category, with XP for each new one. Private, never shown to friends.
+- **Fun facts:** one short fun fact for each drink in the catalog, shown in empty and waiting moments. No health or caffeine claims; every fact is checked against a source before beta.
+- **Focus timer, before launch:** start a focus session; when it ends, Clink offers a flare to friends in one tap ("Coffee, who joins?"). Built after flares, before launch. The Head of Product and CTO decide its details.
+- **Not taken:** leaderboards and country rankings (guideline 9), streaks (no-shame rules), background sounds, clock styles and wallpapers (Clink is opened for seconds).
